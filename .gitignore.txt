@@ -1,0 +1,15 @@
+# Ignore the raw video and audio data
+data/
+*.mp4
+*.mkv
+*.wav
+*.mp3
+
+# Ignore Python environment and cache
+venv/
+__pycache__/
+*.pyc
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
