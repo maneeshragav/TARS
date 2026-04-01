@@ -25,3 +25,8 @@ This project processes raw video files to extract deep insights through three sp
 - `/src`: Modular Python scripts for each AI layer.
 - `/data`: Sample movie trailers (Inception, Spider-Man, Cars).
 - `/notebooks`: Experimental research and model benchmarking.
+
+## 📊 Current Progress
+- **Phase 1 (Complete):** Implemented content-aware scene detection.
+- **Test Case (Inception):** Detected 76 distinct scenes with a threshold of 27.0.
+- **Status:** Moving to Phase 2 (Audio Extraction).
